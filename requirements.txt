@@ -1,0 +1,19 @@
+flask
+flask-cors
+python-dotenv
+
+openai
+langchain
+faiss-cpu  # or use 'faiss-gpu' if GPU support is needed
+
+PyMuPDF      # for PDF parsing (fitz)
+python-docx  # for DOCX parsing
+
+reportlab    # for PDF generation
+matplotlib   # for charts
+pillow       # for image handling
+
+pydantic     # for request/response schemas (optional)
+pdf2docx
+# Testing
+pytest
